@@ -60,6 +60,7 @@ docs/                  # Documentation site (VitePress)
 tests/                 # pytest suite (Python) + Vitest under frontend/ and docs/
 docker/                # Compose volumes
 benchmarks/            # Scale benchmarks (catalog, database, migration)
+macos/                 # macOS desktop app (Objective-C shell + build script)
 ```
 
 See [`CLAUDE.md`](./CLAUDE.md) for the known domain gotchas (Spotify embed schema quirks, yt-dlp anti-bot knobs, tag round-tripping across container formats, etc.).
@@ -201,6 +202,14 @@ make down    # docker compose down
 ```
 
 The Docker image is Alpine-based with `ffmpeg`, `tini`, and `su-exec`. UID / GID / UMASK are env-controlled — check `Dockerfile` and `entrypoint.sh`.
+
+### macOS app
+
+```bash
+make mac-app   # ./macos/build.sh → macos/build/Downtify.app
+```
+
+The Objective-C shell (`macos/DowntifyApp.m`) starts the bundled server on `127.0.0.1` and shows the SPA in a WKWebView window. The bundle carries `frontend/dist`, the server files and a virtualenv built from `requirements.txt`. See `docs/features/macos-app.md` (page `/features/macos-app/`) for the options, the data folders and the limits (not notarized, this Mac only).
 
 ### Docs site
 

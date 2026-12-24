@@ -21,6 +21,10 @@ down:
 run:
 	uv run python main.py web
 
+# Build the macOS desktop app (macos/build/Downtify.app); see docs/features/macos-app.md.
+mac-app:
+	./macos/build.sh
+
 format:
 	uv run ruff format .; ruff check . --fix
 	prettier --write frontend/src/. docs/.vitepress/.
@@ -96,4 +100,4 @@ update:
 %:
 	@:
 
-.PHONY: all build clean up down run format lint export changelog version doc doc-build doc-i18n rm db-up db-migrate db-shell db-backup db-reset
+.PHONY: all build clean up down run mac-app format lint export changelog version doc doc-build doc-i18n rm db-up db-migrate db-shell db-backup db-reset

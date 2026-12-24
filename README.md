@@ -112,6 +112,8 @@ To stay on one release line instead of `latest`, pin a major, minor or exact ver
 
 **Prefer one click?** Downtify is in the app stores of [Umbrel](https://apps.umbrel.com/app/downtify), [CasaOS](https://casaos.zimaspace.com/) and [HomeDock OS](https://www.homedock.cloud/apps/downtify/).
 
+**On a Mac?** `./macos/build.sh` builds a desktop app (`macos/build/Downtify.app`) around the same server and interface — no Docker needed. See [macOS App](https://downtify.henriquesebastiao.com/features/macos-app/).
+
 ## A closer look
 
 <p align="center">

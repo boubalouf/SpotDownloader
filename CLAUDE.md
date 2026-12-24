@@ -44,6 +44,7 @@ frontend/              # Vue SPA (built into frontend/dist, served by FastAPI)
 docs/                  # Documentation: Markdown pages + VitePress site (docs/.vitepress)
 tests/                 # pytest suite (Python) + Vitest under frontend/ and docs/.vitepress/tests
 docker/                # Compose volumes (downloads/, data/, slskd/)
+macos/                 # macOS desktop app (DowntifyApp.m shell + build.sh → Downtify.app)
 ```
 
 Dependencies point one way: `web` → `services` → domain packages → `core` (which imports nothing else from `downtify`). A route only parses the request, calls a service or domain function and shapes the answer; rules live below `web/`. Domain packages may use each other but never `services` or `web` — known exceptions are the Doctor's AI helper (`doctor/ai*.py`, calls Doctor routes as tools), `integrations/aurral.py` (reads `services.settings`) and services that act for a request (read the principal through `web.deps`). Read the env dirs as `paths.DOWNLOAD_DIR` (module attribute, so tests can monkeypatch them). The full guide is in `CONTRIBUTING.md` → *Code organization*; keep the two in sync.
@@ -57,6 +58,7 @@ make format     # ruff format + ruff --fix + prettier (frontend/src, docs/.vitep
 make lint       # ruff check + prettier --check
 make export     # regenerate requirements.txt from uv.lock (Docker build input)
 make up / down  # docker compose
+make mac-app    # ./macos/build.sh → macos/build/Downtify.app (macOS desktop app)
 make doc        # docs dev server (VitePress, hot reload)
 make doc-build  # production docs build into docs/.vitepress/dist
 ```

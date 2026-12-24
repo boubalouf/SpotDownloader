@@ -147,6 +147,7 @@ export default {
       'features/youtube-cookies.md': 'Куки YouTube',
       'features/internationalization.md': 'Перевод (i18n)',
       'features/pwa.md': 'Установка как приложение (PWA)',
+      'features/macos-app.md': 'Приложение для macOS',
       'features/updates.md': 'Уведомления об обновлениях',
       'how-it-works.md': 'Как это работает',
       'troubleshooting.md': 'Решение проблем',

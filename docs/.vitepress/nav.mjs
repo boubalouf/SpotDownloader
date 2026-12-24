@@ -131,6 +131,7 @@ export const NAV = [
       { title: 'Subsonic apps', page: 'features/subsonic.md' },
       { title: 'ListenBrainz', page: 'features/listenbrainz.md' },
       { title: 'Install as an App (PWA)', page: 'features/pwa.md' },
+      { title: 'macOS App', page: 'features/macos-app.md' },
     ],
   },
   {

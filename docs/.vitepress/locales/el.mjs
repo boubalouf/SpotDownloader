@@ -140,6 +140,7 @@ export default {
       'features/youtube-cookies.md': 'Cookies του YouTube',
       'features/internationalization.md': 'Διεθνοποίηση',
       'features/pwa.md': 'Εγκατάσταση ως εφαρμογή (PWA)',
+      'features/macos-app.md': 'Εφαρμογή macOS',
       'features/updates.md': 'Ειδοποιήσεις ενημέρωσης',
       'how-it-works.md': 'Πώς λειτουργεί',
       'troubleshooting.md': 'Αντιμετώπιση προβλημάτων',

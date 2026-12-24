@@ -138,6 +138,7 @@ export default {
       'features/youtube-cookies.md': 'Cookies do YouTube',
       'features/internationalization.md': 'Internacionalização',
       'features/pwa.md': 'Instalar como app (PWA)',
+      'features/macos-app.md': 'App para macOS',
       'features/updates.md': 'Avisos de atualização',
       'how-it-works.md': 'Como funciona',
       'troubleshooting.md': 'Solução de problemas',
